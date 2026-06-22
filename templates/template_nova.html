@@ -29,6 +29,7 @@
             height: 80px;
             padding: 10px 30px;
             width: 100%;
+            box-sizing: border-box;
         }
 
         .table {
@@ -187,8 +188,8 @@
                 <tr class="collapsed" id="row{{ loop.index0 }}">
                     <td colspan="11">
                         <iframe src="{{ row.iframe_src }}" title="{{ row.linha_criativa }}"
-                            width="{{ row.iframe_width }}px" height="{{ row.iframe_height }}px" scrolling="no"
-                            frameborder="0" allow="autoplay; encrypted-media"
+                            width="{{ row.iframe_width|int + 2 }}px" height="{{ row.iframe_height|int + 2 }}px"
+                            scrolling="no" frameborder="0" allow="autoplay; encrypted-media"
                             style="border: 1px solid lightgray; box-sizing: border-box;">
                         </iframe>
                     </td>
